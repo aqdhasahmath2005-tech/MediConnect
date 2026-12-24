@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1860" height="800" viewBox="0 0 1860 800">
+<rect width="100%" height="100%" fill="#F7F9FD"/>
+<text x="45" y="52" fill="#14213D" font-family="Arial,sans-serif" font-size="29" font-weight="bold">MediConnect  /  UX WIREFRAMES</text>
+<text x="45" y="79" fill="#77839C" font-family="Arial,sans-serif" font-size="16">Task C · Patient journey · low-fidelity screen architecture (not live app screenshots)</text>
+<rect x="45" y="117" width="274" height="589" rx="28" fill="#FFFFFF" stroke="#E5EAF3" stroke-width="1"/>
+<rect x="137" y="130" width="90" height="6" rx="3" fill="#E5EAF3"/>
+<text x="57" y="733" fill="#14213D" font-size="17" font-family="Arial,sans-serif" font-weight="bold">01   Sign in / Register</text>
+<rect x="55" y="150" width="254" height="155" rx="18" fill="#4C63E6"/>
+<text x="74" y="193" fill="white" font-size="19" font-family="Arial,sans-serif" font-weight="bold">✚  MediConnect</text>
+<text x="74" y="230" fill="white" font-size="22" font-family="Arial,sans-serif" font-weight="bold">Healthcare, made</text>
+<text x="74" y="259" fill="white" font-size="17" font-family="Arial,sans-serif">simple for you.</text>
+<text x="67" y="339" fill="#14213D" font-size="21" font-family="Arial,sans-serif" font-weight="bold">Welcome back</text>
+<text x="67" y="362" fill="#77839C" font-size="12" font-family="Arial,sans-serif">Sign in to your dashboard</text>
+<text x="67" y="400" fill="#14213D" font-size="12" font-family="Arial,sans-serif" font-weight="bold">Email / mobile</text>
+<rect x="67" y="411" width="230" height="39" rx="7" fill="#F7F9FD"/>
+<text x="79" y="436" fill="#77839C" font-size="12" font-family="Arial,sans-serif">you@example.com</text>
+<text x="67" y="483" fill="#14213D" font-size="12" font-family="Arial,sans-serif" font-weight="bold">Password</text>
+<rect x="67" y="494" width="230" height="39" rx="7" fill="#F7F9FD"/>
+<text x="79" y="519" fill="#77839C" font-size="14" font-family="Arial,sans-serif">••••••••</text>
+<rect x="67" y="560" width="230" height="41" rx="8" fill="#4C63E6"/>
+<text x="159" y="585" fill="white" font-size="14" font-family="Arial,sans-serif" font-weight="bold">Sign in</text>
+<text x="113" y="630" fill="#4C63E6" font-size="13" font-family="Arial,sans-serif" font-weight="bold">Create an account</text>
+<rect x="67" y="657" width="230" height="32" rx="8" fill="#EEF0FF"/>
+<text x="87" y="679" fill="#4C63E6" font-size="12" font-family="Arial,sans-serif" font-weight="bold">Sign in / Create account</text>
+<rect x="346" y="117" width="274" height="589" rx="28" fill="#FFFFFF" stroke="#E5EAF3" stroke-width="1"/>
+<rect x="438" y="130" width="90" height="6" rx="3" fill="#E5EAF3"/>
+<text x="358" y="733" fill="#14213D" font-size="17" font-family="Arial,sans-serif" font-weight="bold">02   Home</text>
+<text x="366" y="175" fill="#77839C" font-size="13" font-family="Arial,sans-serif">Hello, Patient</text>
+<text x="366" y="207" fill="#14213D" font-size="23" font-family="Arial,sans-serif" font-weight="bold">Ready for better care?</text>
+<rect x="361" y="233" width="244" height="143" rx="16" fill="#4C63E6"/>
+<text x="377" y="260" fill="#E6EAFF" font-size="10" font-family="Arial,sans-serif" font-weight="bold">CARE MADE SIMPLE</text>
+<text x="377" y="297" fill="white" font-size="22" font-family="Arial,sans-serif" font-weight="bold">Better care</text>
+<text x="377" y="323" fill="white" font-size="22" font-family="Arial,sans-serif" font-weight="bold">starts here.</text>
+<rect x="377" y="336" width="110" height="28" rx="7" fill="white"/>
+<text x="390" y="355" fill="#4C63E6" font-size="11" font-family="Arial,sans-serif" font-weight="bold">Find a doctor →</text>
+<text x="364" y="410" fill="#14213D" font-size="17" font-family="Arial,sans-serif" font-weight="bold">What do you need?</text>
+<rect x="361" y="424" width="75" height="87" rx="12" fill="#F7F9FD"/>
+<text x="383" y="465" fill="#4C63E6" font-size="19" font-family="Arial,sans-serif" font-weight="bold">✚</text>
+<text x="369" y="496" fill="#14213D" font-size="11" font-family="Arial,sans-serif" font-weight="bold">Doctors</text>
+<rect x="444" y="424" width="75" height="87" rx="12" fill="#F7F9FD"/>
+<text x="466" y="465" fill="#4C63E6" font-size="19" font-family="Arial,sans-serif" font-weight="bold">▣</text>
+<text x="452" y="496" fill="#14213D" font-size="11" font-family="Arial,sans-serif" font-weight="bold">Lab tests</text>
+<rect x="527" y="424" width="75" height="87" rx="12" fill="#F7F9FD"/>
+<text x="549" y="465" fill="#4C63E6" font-size="19" font-family="Arial,sans-serif" font-weight="bold">♡</text>
+<text x="535" y="496" fill="#14213D" font-size="11" font-family="Arial,sans-serif" font-weight="bold">Check-ups</text>
+<text x="364" y="550" fill="#14213D" font-size="17" font-family="Arial,sans-serif" font-weight="bold">Specialties</text>
+<rect x="362" y="564" width="72" height="57" rx="12" fill="#EEF0FF"/>
+<text x="373" y="597" fill="#14213D" font-size="11" font-family="Arial,sans-serif">General</text>
+<rect x="443" y="564" width="72" height="57" rx="12" fill="#EEF0FF"/>
+<text x="454" y="597" fill="#14213D" font-size="11" font-family="Arial,sans-serif">Cardio</text>
+<rect x="524" y="564" width="72" height="57" rx="12" fill="#EEF0FF"/>
+<text x="535" y="597" fill="#14213D" font-size="11" font-family="Arial,sans-serif">Skin</text>
+<text x="364" y="650" fill="#14213D" font-size="15" font-family="Arial,sans-serif" font-weight="bold">Popular doctors</text>
+<rect x="362" y="663" width="242" height="32" rx="9" fill="#F7F9FD"/>
+<text x="377" y="684" fill="#14213D" font-size="12" font-family="Arial,sans-serif">Dr. A. Fernando       →</text>
+<rect x="647" y="117" width="274" height="589" rx="28" fill="#FFFFFF" stroke="#E5EAF3" stroke-width="1"/>
+<rect x="739" y="130" width="90" height="6" rx="3" fill="#E5EAF3"/>
+<text x="659" y="733" fill="#14213D" font-size="17" font-family="Arial,sans-serif" font-weight="bold">03   Browse &amp; filter</text>
+<text x="667" y="182" fill="#14213D" font-size="21" font-family="Arial,sans-serif" font-weight="bold">Find your care</text>
+<rect x="666" y="207" width="236" height="44" rx="12" fill="#F7F9FD"/>
+<text x="680" y="235" fill="#77839C" font-size="12" font-family="Arial,sans-serif">⌕  Search doctor or hospital</text>
+<rect x="664" y="272" width="76" height="31" rx="12" fill="#4C63E6"/>
+<text x="676" y="293" fill="white" font-size="11" font-family="Arial,sans-serif" font-weight="bold">Doctors</text>
+<rect x="745" y="272" width="76" height="31" rx="12" fill="#F7F9FD"/>
+<text x="757" y="293" fill="#14213D" font-size="11" font-family="Arial,sans-serif" font-weight="bold">Lab</text>
+<rect x="826" y="272" width="76" height="31" rx="12" fill="#F7F9FD"/>
+<text x="838" y="293" fill="#14213D" font-size="11" font-family="Arial,sans-serif" font-weight="bold">Packages</text>
+<text x="665" y="330" fill="#77839C" font-size="11" font-family="Arial,sans-serif" font-weight="bold">LOCATION</text>
+<rect x="666" y="343" width="70" height="32" rx="12" fill="#4C63E6"/>
+<text x="681" y="364" fill="white" font-size="11" font-family="Arial,sans-serif">All</text>
+<rect x="743" y="343" width="70" height="32" rx="12" fill="#F7F9FD"/>
+<text x="758" y="364" fill="#14213D" font-size="11" font-family="Arial,sans-serif">Colombo</text>
+<rect x="820" y="343" width="70" height="32" rx="12" fill="#F7F9FD"/>
+<text x="835" y="364" fill="#14213D" font-size="11" font-family="Arial,sans-serif">Kandy</text>
+<text x="665" y="402" fill="#77839C" font-size="11" font-family="Arial,sans-serif" font-weight="bold">SPECIALTY</text>
+<rect x="666" y="414" width="70" height="33" rx="12" fill="#4C63E6"/>
+<text x="682" y="435" fill="white" font-size="11" font-family="Arial,sans-serif">All</text>
+<rect x="743" y="414" width="70" height="33" rx="12" fill="#F7F9FD"/>
+<text x="759" y="435" fill="#14213D" font-size="11" font-family="Arial,sans-serif">Cardio</text>
+<rect x="820" y="414" width="70" height="33" rx="12" fill="#F7F9FD"/>
+<text x="836" y="435" fill="#14213D" font-size="11" font-family="Arial,sans-serif">GP</text>
+<text x="666" y="480" fill="#14213D" font-size="14" font-family="Arial,sans-serif" font-weight="bold">12 doctors found</text>
+<rect x="664" y="497" width="238" height="59" rx="12" fill="#F7F9FD"/>
+<rect x="674" y="507" width="38" height="38" rx="19" fill="#EEF0FF"/>
+<text x="724" y="520" fill="#14213D" font-size="12" font-family="Arial,sans-serif" font-weight="bold">Dr. A. Fernando</text>
+<text x="724" y="539" fill="#77839C" font-size="11" font-family="Arial,sans-serif">Colombo  •  4.9 stars</text>
+<rect x="664" y="565" width="238" height="59" rx="12" fill="#F7F9FD"/>
+<rect x="674" y="575" width="38" height="38" rx="19" fill="#EEF0FF"/>
+<text x="724" y="588" fill="#14213D" font-size="12" font-family="Arial,sans-serif" font-weight="bold">Dr. N. Perera</text>
+<text x="724" y="607" fill="#77839C" font-size="11" font-family="Arial,sans-serif">Colombo  •  4.9 stars</text>
+<rect x="664" y="633" width="238" height="59" rx="12" fill="#F7F9FD"/>
+<rect x="674" y="643" width="38" height="38" rx="19" fill="#EEF0FF"/>
+<text x="724" y="656" fill="#14213D" font-size="12" font-family="Arial,sans-serif" font-weight="bold">Dr. S. Jayasinghe</text>
+<text x="724" y="675" fill="#77839C" font-size="11" font-family="Arial,sans-serif">Kandy  •  4.9 stars</text>
+<rect x="948" y="117" width="274" height="589" rx="28" fill="#FFFFFF" stroke="#E5EAF3" stroke-width="1"/>
+<rect x="1040" y="130" width="90" height="6" rx="3" fill="#E5EAF3"/>
+<text x="960" y="733" fill="#14213D" font-size="17" font-family="Arial,sans-serif" font-weight="bold">04   Doctor details</text>
+<rect x="1039" y="157" width="92" height="92" rx="47" fill="#EEF0FF"/>
+<text x="1068" y="217" fill="#4C63E6" font-size="37" font-family="Arial,sans-serif" font-weight="bold">✚</text>
+<text x="1009" y="282" fill="#14213D" font-size="21" font-family="Arial,sans-serif" font-weight="bold">Dr. A. Fernando</text>
+<text x="1043" y="305" fill="#4C63E6" font-size="12" font-family="Arial,sans-serif" font-weight="bold">General Practice</text>
+<rect x="968" y="338" width="234" height="67" rx="13" fill="#F7F9FD"/>
+<text x="981" y="362" fill="#14213D" font-size="14" font-family="Arial,sans-serif" font-weight="bold">4.9</text>
+<text x="981" y="386" fill="#77839C" font-size="10" font-family="Arial,sans-serif">Rating</text>
+<text x="1058" y="362" fill="#14213D" font-size="14" font-family="Arial,sans-serif" font-weight="bold">12 yrs</text>
+<text x="1058" y="386" fill="#77839C" font-size="10" font-family="Arial,sans-serif">Experience</text>
+<text x="1135" y="362" fill="#14213D" font-size="14" font-family="Arial,sans-serif" font-weight="bold">Colombo</text>
+<text x="1135" y="386" fill="#77839C" font-size="10" font-family="Arial,sans-serif">City</text>
+<text x="968" y="449" fill="#14213D" font-size="17" font-family="Arial,sans-serif" font-weight="bold">About the doctor</text>
+<text x="968" y="478" fill="#77839C" font-size="12" font-family="Arial,sans-serif">Focuses on preventive medicine,</text>
+<text x="968" y="498" fill="#77839C" font-size="12" font-family="Arial,sans-serif">everyday illnesses and care.</text>
+<text x="968" y="543" fill="#14213D" font-size="16" font-family="Arial,sans-serif" font-weight="bold">Consultation fees</text>
+<rect x="968" y="558" width="232" height="86" rx="10" fill="#F7F9FD"/>
+<text x="982" y="585" fill="#14213D" font-size="12" font-family="Arial,sans-serif">In person          Rs. 2,800</text>
+<text x="982" y="619" fill="#14213D" font-size="12" font-family="Arial,sans-serif">Online               Rs. 1,900</text>
+<rect x="968" y="655" width="232" height="37" rx="10" fill="#4C63E6"/>
+<text x="1014" y="679" fill="white" font-size="13" font-family="Arial,sans-serif" font-weight="bold">Book appointment</text>
+<rect x="1249" y="117" width="274" height="589" rx="28" fill="#FFFFFF" stroke="#E5EAF3" stroke-width="1"/>
+<rect x="1341" y="130" width="90" height="6" rx="3" fill="#E5EAF3"/>
+<text x="1261" y="733" fill="#14213D" font-size="17" font-family="Arial,sans-serif" font-weight="bold">05   Select date &amp; time</text>
+<text x="1269" y="178" fill="#14213D" font-size="21" font-family="Arial,sans-serif" font-weight="bold">Book appointment</text>
+<rect x="1268" y="196" width="236" height="68" rx="12" fill="#F7F9FD"/>
+<text x="1280" y="221" fill="#14213D" font-size="13" font-family="Arial,sans-serif" font-weight="bold">Dr. A. Fernando</text>
+<text x="1280" y="242" fill="#77839C" font-size="11" font-family="Arial,sans-serif">General Practice</text>
+<text x="1267" y="297" fill="#14213D" font-size="15" font-family="Arial,sans-serif" font-weight="bold">Consultation type</text>
+<rect x="1267" y="310" width="113" height="34" rx="10" fill="#4C63E6"/>
+<text x="1284" y="332" fill="white" font-size="12" font-family="Arial,sans-serif" font-weight="bold">In person</text>
+<rect x="1391" y="310" width="112" height="34" rx="10" fill="#F7F9FD"/>
+<text x="1414" y="332" fill="#14213D" font-size="12" font-family="Arial,sans-serif">Online</text>
+<text x="1267" y="381" fill="#14213D" font-size="15" font-family="Arial,sans-serif" font-weight="bold">Choose a date</text>
+<rect x="1267" y="396" width="54" height="72" rx="9" fill="#F7F9FD"/>
+<text x="1275" y="417" fill="#77839C" font-size="10" font-family="Arial,sans-serif">MON</text>
+<text x="1285" y="449" fill="#14213D" font-size="19" font-family="Arial,sans-serif" font-weight="bold">17</text>
+<rect x="1328" y="396" width="54" height="72" rx="9" fill="#4C63E6"/>
+<text x="1336" y="417" fill="white" font-size="10" font-family="Arial,sans-serif">TUE</text>
+<text x="1346" y="449" fill="white" font-size="19" font-family="Arial,sans-serif" font-weight="bold">18</text>
+<rect x="1389" y="396" width="54" height="72" rx="9" fill="#F7F9FD"/>
+<text x="1397" y="417" fill="#77839C" font-size="10" font-family="Arial,sans-serif">WED</text>
+<text x="1407" y="449" fill="#14213D" font-size="19" font-family="Arial,sans-serif" font-weight="bold">19</text>
+<rect x="1450" y="396" width="54" height="72" rx="9" fill="#F7F9FD"/>
+<text x="1458" y="417" fill="#77839C" font-size="10" font-family="Arial,sans-serif">THU</text>
+<text x="1468" y="449" fill="#14213D" font-size="19" font-family="Arial,sans-serif" font-weight="bold">20</text>
+<text x="1267" y="505" fill="#14213D" font-size="15" font-family="Arial,sans-serif" font-weight="bold">Available time slots</text>
+<rect x="1266" y="523" width="72" height="36" rx="9" fill="#F7F9FD"/>
+<text x="1279" y="546" fill="#14213D" font-size="12" font-family="Arial,sans-serif" font-weight="bold">09:00</text>
+<rect x="1346" y="523" width="72" height="36" rx="9" fill="#F7F9FD"/>
+<text x="1359" y="546" fill="#14213D" font-size="12" font-family="Arial,sans-serif" font-weight="bold">09:30</text>
+<rect x="1426" y="523" width="72" height="36" rx="9" fill="#4C63E6"/>
+<text x="1439" y="546" fill="white" font-size="12" font-family="Arial,sans-serif" font-weight="bold">10:00</text>
+<rect x="1266" y="567" width="72" height="36" rx="9" fill="#F7F9FD"/>
+<text x="1279" y="590" fill="#14213D" font-size="12" font-family="Arial,sans-serif" font-weight="bold">10:30</text>
+<rect x="1346" y="567" width="72" height="36" rx="9" fill="#F7F9FD"/>
+<text x="1359" y="590" fill="#14213D" font-size="12" font-family="Arial,sans-serif" font-weight="bold">11:00</text>
+<rect x="1426" y="567" width="72" height="36" rx="9" fill="#F7F9FD"/>
+<text x="1439" y="590" fill="#14213D" font-size="12" font-family="Arial,sans-serif" font-weight="bold">14:00</text>
+<rect x="1267" y="622" width="237" height="39" rx="9" fill="#F7F9FD"/>
+<text x="1280" y="648" fill="#14213D" font-size="12" font-family="Arial,sans-serif" font-weight="bold">Estimated total     Rs. 2,800</text>
+<rect x="1267" y="669" width="237" height="30" rx="9" fill="#4C63E6"/>
+<text x="1327" y="690" fill="white" font-size="12" font-family="Arial,sans-serif" font-weight="bold">Confirm booking</text>
+<rect x="1550" y="117" width="274" height="589" rx="28" fill="#FFFFFF" stroke="#E5EAF3" stroke-width="1"/>
+<rect x="1642" y="130" width="90" height="6" rx="3" fill="#E5EAF3"/>
+<text x="1562" y="733" fill="#14213D" font-size="17" font-family="Arial,sans-serif" font-weight="bold">06   Manage bookings</text>
+<text x="1570" y="180" fill="#14213D" font-size="21" font-family="Arial,sans-serif" font-weight="bold">My appointments</text>
+<text x="1570" y="200" fill="#77839C" font-size="12" font-family="Arial,sans-serif">Consultations and history</text>
+<rect x="1566" y="226" width="116" height="35" rx="11" fill="#4C63E6"/>
+<text x="1579" y="249" fill="white" font-size="12" font-family="Arial,sans-serif" font-weight="bold">Upcoming (1)</text>
+<rect x="1692" y="226" width="112" height="35" rx="11" fill="#F7F9FD"/>
+<text x="1710" y="249" fill="#14213D" font-size="12" font-family="Arial,sans-serif">History (2)</text>
+<rect x="1568" y="287" width="235" height="160" rx="13" fill="#F7F9FD"/>
+<text x="1580" y="314" fill="#14213D" font-size="14" font-family="Arial,sans-serif" font-weight="bold">Dr. A. Fernando</text>
+<text x="1580" y="333" fill="#77839C" font-size="11" font-family="Arial,sans-serif">General Practice</text>
+<rect x="1720" y="309" width="72" height="20" rx="7" fill="#E5F9F4"/>
+<text x="1730" y="324" fill="#4C63E6" font-size="8" font-family="Arial,sans-serif" font-weight="bold">CONFIRMED</text>
+<text x="1580" y="382" fill="#14213D" font-size="12" font-family="Arial,sans-serif">Tue, 17 Nov 2026</text>
+<text x="1580" y="407" fill="#77839C" font-size="12" font-family="Arial,sans-serif">10:00  ·  In-person</text>
+<text x="1570" y="486" fill="#14213D" font-size="17" font-family="Arial,sans-serif" font-weight="bold">Appointment actions</text>
+<rect x="1568" y="506" width="236" height="49" rx="10" fill="white" stroke="#DAE3E7" stroke-width="1"/>
+<text x="1613" y="536" fill="#4C63E6" font-size="14" font-family="Arial,sans-serif" font-weight="bold">Reschedule   →</text>
+<rect x="1568" y="565" width="236" height="48" rx="10" fill="#FFF0EF"/>
+<text x="1626" y="595" fill="#C94B4B" font-size="14" font-family="Arial,sans-serif" font-weight="bold">Cancel booking</text>
+<text x="1571" y="660" fill="#77839C" font-size="11" font-family="Arial,sans-serif">View past bookings in History</text>
+</svg>

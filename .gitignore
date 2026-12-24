@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+.env*
+dist/
+*.apk
+*.ipa
+*.db
+.DS_Store

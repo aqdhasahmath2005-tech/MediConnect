@@ -1,0 +1,139 @@
+
+> mediconnect-patient-app@1.1.0 test
+> node --experimental-strip-types --test tests/*.test.mjs
+
+TAP version 13
+# (node:2008) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:2008) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///mnt/data/Mediconnect_Excellent_Work/MediConnect/src/utils/validation.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /mnt/data/Mediconnect_Excellent_Work/MediConnect/package.json.
+# Subtest: UT-01: Sri Lankan phone numbers are normalised
+ok 1 - UT-01: Sri Lankan phone numbers are normalised
+  ---
+  duration_ms: 1.411451
+  type: 'test'
+  ...
+# Subtest: UT-02: email normalisation is case insensitive
+ok 2 - UT-02: email normalisation is case insensitive
+  ---
+  duration_ms: 0.14931
+  type: 'test'
+  ...
+# Subtest: UT-03: malformed and overseas numbers are rejected
+ok 3 - UT-03: malformed and overseas numbers are rejected
+  ---
+  duration_ms: 0.192924
+  type: 'test'
+  ...
+# Subtest: UT-04: reject minimum and maximum name violations
+ok 4 - UT-04: reject minimum and maximum name violations
+  ---
+  duration_ms: 1.011481
+  type: 'test'
+  ...
+# Subtest: UT-05: accept Unicode human names but reject digits
+ok 5 - UT-05: accept Unicode human names but reject digits
+  ---
+  duration_ms: 0.714944
+  type: 'test'
+  ...
+# Subtest: UT-06: password length limits and composition
+ok 6 - UT-06: password length limits and composition
+  ---
+  duration_ms: 0.186475
+  type: 'test'
+  ...
+# Subtest: UT-07: normal and leap-year dates
+ok 7 - UT-07: normal and leap-year dates
+  ---
+  duration_ms: 0.592413
+  type: 'test'
+  ...
+# Subtest: UT-08: DOB cannot be in future or before 1900
+ok 8 - UT-08: DOB cannot be in future or before 1900
+  ---
+  duration_ms: 0.178693
+  type: 'test'
+  ...
+# Subtest: UT-09: past and invalid appointment times are rejected
+ok 9 - UT-09: past and invalid appointment times are rejected
+  ---
+  duration_ms: 0.367902
+  type: 'test'
+  ...
+# Subtest: UT-10: doctor schedule respects working days
+ok 10 - UT-10: doctor schedule respects working days
+  ---
+  duration_ms: 0.404326
+  type: 'test'
+  ...
+# Subtest: UT-11: doctor schedule respects available times
+ok 11 - UT-11: doctor schedule respects available times
+  ---
+  duration_ms: 1.2686
+  type: 'test'
+  ...
+# Subtest: UT-12: date displays use Sri Lanka locale-friendly formatting
+ok 12 - UT-12: date displays use Sri Lanka locale-friendly formatting
+  ---
+  duration_ms: 11.973693
+  type: 'test'
+  ...
+# Subtest: UT-13: currency formats numbers
+ok 13 - UT-13: currency formats numbers
+  ---
+  duration_ms: 3.041934
+  type: 'test'
+  ...
+# Subtest: UT-14: upcoming date generator returns count and valid dates
+ok 14 - UT-14: upcoming date generator returns count and valid dates
+  ---
+  duration_ms: 0.234245
+  type: 'test'
+  ...
+# Subtest: UT-15: local date is YYYY-MM-DD
+ok 15 - UT-15: local date is YYYY-MM-DD
+  ---
+  duration_ms: 0.107419
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 140.775562
+PASS DB-01: Doctor slot unique for different patients
+PASS DB-02: Patient cannot book two providers at same time
+PASS DB-03: Booking must refer to exactly one doctor or service
+PASS DB-04: Booking must have at least one provider
+PASS DB-05: Reject negative service price
+PASS DB-06: Reject invalid service kind
+PASS DB-07: Reject doctor with missing hospital
+PASS DB-08: Reject invalid doctor rating
+PASS DB-09: Reject duplicate account contact
+PASS DB-10: Reject unknown booking user
+PASS DB-11: Reject unsupported booking status
+PASS DB-12: Reject unsupported consultation type
+PASS DB-13: Cancellation releases doctor slot
+PASS DB-14: Reschedule cannot steal an occupied slot
+PASS DB-15: Patient medical notes stored with user key
+PASS DB-16: Notification read/unread state persists in database
+PASS DB-17: Support ticket stored locally
+PASS DB-18: Re-running schema is idempotent
+PASS DB-19: SQLite integrity and foreign keys valid
+PASS DB-20: Bookings and notes persist across database connections
+PASS DB-21: Account deletion cascades to owned data, preserves other accounts
+
+21 SQL checks passed (Python sqlite3; not a native-device test).
+PASS: project packaging audit (20 required files, SQLite schema sync, build config, image-free doctors).
+
+NOT RUN (environmental limitations):
+- npm install: timed out due to package registry/network environment.
+- npm run typecheck: requires project dependencies (not installed in this environment).
+- Expo Metro bundle, Android APK, iOS IPA, real Android/iOS device UI / notification testing: NOT RUN.
+- Static TypeScript/TSX parser/transpilation audit (globally available tsc 5.8.3): 21 files, 0 parser errors (does not check external types).

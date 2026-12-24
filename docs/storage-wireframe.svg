@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="1040" viewBox="0 0 520 1040">
+<rect width="520" height="1040" fill="#F3F6FC"/>
+<rect x="50" y="25" width="420" height="990" rx="42" fill="#FFFFFF" stroke="#182444" stroke-width="7"/>
+<rect x="215" y="38" width="90" height="9" rx="5" fill="#BCC5DD"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#20345D">
+<text x="83" y="108" font-size="24" font-weight="bold">‹  Data &amp; storage</text>
+<text x="83" y="163" font-size="26" font-weight="bold">SQLite database</text>
+<text x="83" y="193" font-size="15" fill="#7584A4">Live storage details from your device</text>
+<rect x="78" y="225" width="365" height="95" rx="16" fill="#E7F9F3" stroke="#9EDCCF"/>
+<text x="98" y="260" font-size="21" fill="#08785D" font-weight="bold">✓  Integrity checks passed</text>
+<text x="98" y="292" font-size="15">Integrity: ok  ·  FK errors: 0</text>
+<rect x="78" y="343" width="365" height="315" rx="17" fill="#FFF" stroke="#D8E0ED"/>
+<text x="99" y="378" font-size="21" font-weight="bold">Database</text>
+<text x="99" y="402" font-size="14" fill="#697894">mediconnect-v1.db · local SQLite</text>
+<line x1="99" x2="422" y1="419" y2="419" stroke="#E6EBF4" />
+<text x="99" y="452" font-size="15">Local patient accounts</text><text x="406" y="452" text-anchor="end" font-weight="bold">1</text>
+<text x="99" y="491" font-size="15">Care centres</text><text x="406" y="491" text-anchor="end" font-weight="bold">6</text>
+<text x="99" y="530" font-size="15">Doctors</text><text x="406" y="530" text-anchor="end" font-weight="bold">12</text>
+<text x="99" y="569" font-size="15">Appointments</text><text x="406" y="569" text-anchor="end" font-weight="bold">2</text>
+<text x="99" y="608" font-size="15">Notifications</text><text x="406" y="608" text-anchor="end" font-weight="bold">4</text>
+<text x="99" y="640" font-size="13" fill="#8090B0">Counts shown are illustrative wireframe data</text>
+<rect x="79" y="680" width="364" height="63" rx="15" fill="#4C63E6"/>
+<text x="261" y="721" font-size="19" text-anchor="middle" font-weight="bold" fill="#fff">↻   Refresh live counts</text>
+<rect x="79" y="758" width="364" height="63" rx="15" fill="#F0F2FF" stroke="#4C63E6"/>
+<text x="261" y="798" font-size="17" text-anchor="middle" font-weight="bold">Send a test notification</text>
+<rect x="79" y="838" width="364" height="84" rx="14" fill="#FFF1E4"/>
+<text x="99" y="865" font-size="18" font-weight="bold">Privacy &amp; persistence</text>
+<text x="99" y="889" font-size="13">Local only. No cloud sync.</text>
+<text x="99" y="906" font-size="13">Never enter real patient data.</text>
+<text x="261" y="958" font-size="16" text-anchor="middle" fill="#CC5267" font-weight="bold">Erase my local account</text>
+<text x="261" y="1004" font-size="13" text-anchor="middle" fill="#8A97B1">WIREFRAME • NOT A DEVICE SCREENSHOT</text>
+</g></svg>

@@ -1,0 +1,11 @@
+digraph Class { graph [label="MediConnect • Domain Class Diagram",labelloc=t, fontsize=20,fontname="Arial",bgcolor=white, ranksep=.65, nodesep=.35]; node [shape=record,style="filled",fillcolor="#ECF6F7",color="#6A989C",fontname="Arial", fontsize=11,margin=.12]; edge [arrowhead="open",color="#37556A",fontsize=10,fontname="Arial"];
+Patient [label="{Patient|id: String\lcontact: String\lfull_name: String\l}"];
+Hospital [label="{Hospital|id: String\lname: String\lcity: String\l}"];
+Doctor [label="{Doctor|id: String\lspecialty: String\lfees: Number\ldays / slots: String\l}"];
+Service [label="{MedicalService|id: String\lkind: lab/package\lprice: Number\l}"];
+Booking [label="{Booking|id: String\ldate: String\lslot: String\lstatus: String\l}"];
+Medical [label="{MedicalEntry|id: String\ltitle: String\ldetails: String\l}"];
+Notif [label="{Notification|id: String\lkind: String\lbody: String\l}"];
+Support [label="{SupportTicket|id: String\luser_id: String\lsubject: String\lstatus: String\l}"];
+Patient->Booking [label="1 to many"];Patient->Medical;Patient->Notif;Patient->Support;Hospital->Doctor;Hospital->Service;Hospital->Booking;Booking->Doctor [label="0 or 1"];Booking->Service [label="0 or 1"];
+}

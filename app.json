@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "MediConnect",
+    "slug": "mediconnect-sri-lanka",
+    "scheme": "mediconnect",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F7F9FD",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "lk.demo.mediconnect",
+      "infoPlist": {
+        "NSUserNotificationsUsageDescription": "Appointment reminders and health updates."
+      }
+    },
+    "android": {
+      "package": "lk.demo.mediconnect",
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#086F79"
+      }
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-secure-store",
+      "expo-notifications"
+    ]
+  }
+}
